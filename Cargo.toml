@@ -1,0 +1,12 @@
+[package]
+name = "lightpanda-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+doctest = false
+name = "lightpanda-rs"
+path = "src/main.rs"
+test = false
+
+[dependencies]
