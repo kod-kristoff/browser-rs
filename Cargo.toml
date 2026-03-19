@@ -11,3 +11,4 @@ test = false
 
 [dependencies]
 anyhow = "1.0.102"
+log = "0.4.29"
